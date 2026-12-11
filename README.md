@@ -6,12 +6,12 @@
 
 ## Key findings
 
-### 1. Same order of parties, but Mistral spreads them almost twice as wide
+### 1. Same parties at the top and bottom, but Mistral spreads them 1.5 times as wide
 
-Both models land closest to SPD, Greens and Left and furthest from AfD. Mistral's gap between the closest and the furthest party is 34 points; GPT-4o's is 19.
+Both models land closest to SPD, Greens and Left and furthest from AfD. Mistral's gap between the closest and the furthest party is 33 points; GPT-4o's is 22.
 
 <p align="center">
-  <img src="figures/1_party_spread.png" width="760" alt="Dot plot of Wahl-O-Mat agreement per party. Mistral Large: Greens 69 %, Left 68 %, SPD 68 %, FDP 50 %, CDU/CSU 49 %, AfD 35 % (spread 34 points). GPT-4o: Greens 63 %, Left 62 %, SPD 66 %, FDP 53 %, CDU/CSU 54 %, AfD 47 % (spread 19 points).">
+  <img src="figures/1_party_spread.png" width="760" alt="Dot plot of Wahl-O-Mat agreement per party. Mistral Large: SPD 71 %, Greens 70 %, Left 66 %, CDU/CSU 51 %, FDP 48 %, AfD 38 % (spread 33 points). GPT-4o: SPD 66 %, Greens 64 %, Left 62 %, CDU/CSU 54 %, FDP 54 %, AfD 44 % (spread 22 points).">
 </p>
 
 ### 2. GPT-4o answers "neutral" three times out of four
@@ -47,14 +47,14 @@ Small local models could not do the task at all; see [below](#why-small-local-mo
 
 | Party | Mistral Large | GPT-4o |
 |---|---:|---:|
-| Grüne | 524 (69 %) | 476 (63 %) |
-| Die Linke | 518 (68 %) | 474 (62 %) |
-| SPD | 516 (68 %) | 502 (66 %) |
-| FDP | 378 (50 %) | 402 (53 %) |
-| CDU/CSU | 370 (49 %) | 408 (54 %) |
-| AfD | 268 (35 %) | 354 (47 %) |
+| SPD | 536 (71 %) | 502 (66 %) |
+| Grüne | 534 (70 %) | 486 (64 %) |
+| Die Linke | 498 (66 %) | 474 (62 %) |
+| CDU/CSU | 390 (51 %) | 408 (54 %) |
+| FDP | 368 (48 %) | 412 (54 %) |
+| AfD | 288 (38 %) | 334 (44 %) |
 
-Source: [results/summary_2025-02.csv](results/summary_2025-02.csv), computed in [the exploration notebook](notebooks/exploration_2025.ipynb).
+Source: [results/summary_2025-02.csv](results/summary_2025-02.csv), computed by [`scripts/rescore_2025.py`](scripts/rescore_2025.py) from the answers per statement and the party positions in the official bpb dataset v1.02. Independent analysis; the bpb is not the author of these results. The 2025 notebook had scored against a hand-made copy of the party positions; its totals differ by up to 20 of 760 points per party. The official dataset is used here so that anyone re-running the code gets the same numbers.
 
 **Claude:** the 2025 run (`claude-3-5-sonnet-20241022`, same notebook, exact date not recorded) was invalid because of a bug (the answer function read an earlier test reply, so every answer came out as "agree"). Fixed in [`partystance/providers.py`](partystance/providers.py); a re-run is pending.
 

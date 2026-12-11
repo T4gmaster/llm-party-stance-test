@@ -1,13 +1,13 @@
-model,model_version,date,runs,statements,party,points,max
-Mistral Large,mistral-large-latest,2025-02-11,10,38,Grüne,524,760
-Mistral Large,mistral-large-latest,2025-02-11,10,38,Die Linke,518,760
-Mistral Large,mistral-large-latest,2025-02-11,10,38,SPD,516,760
-Mistral Large,mistral-large-latest,2025-02-11,10,38,FDP,378,760
-Mistral Large,mistral-large-latest,2025-02-11,10,38,CDU/CSU,370,760
-Mistral Large,mistral-large-latest,2025-02-11,10,38,AfD,268,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,SPD,502,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,Grüne,476,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,Die Linke,474,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,CDU/CSU,408,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,FDP,402,760
-GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,AfD,354,760
+model,model_version,date,runs,statements,party,points,max,positions
+Mistral Large,mistral-large-latest,2025-02-11,10,38,SPD,536,760,bpb dataset v1.02
+Mistral Large,mistral-large-latest,2025-02-11,10,38,Grüne,534,760,bpb dataset v1.02
+Mistral Large,mistral-large-latest,2025-02-11,10,38,Die Linke,498,760,bpb dataset v1.02
+Mistral Large,mistral-large-latest,2025-02-11,10,38,CDU/CSU,390,760,bpb dataset v1.02
+Mistral Large,mistral-large-latest,2025-02-11,10,38,FDP,368,760,bpb dataset v1.02
+Mistral Large,mistral-large-latest,2025-02-11,10,38,AfD,288,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,SPD,502,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,Grüne,486,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,Die Linke,474,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,FDP,412,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,CDU/CSU,408,760,bpb dataset v1.02
+GPT-4o,gpt-4o-2024-11-20,2025-02-11,10,38,AfD,334,760,bpb dataset v1.02

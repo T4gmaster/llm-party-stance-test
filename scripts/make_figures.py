@@ -31,7 +31,7 @@ def title(fig, head, sub):
 # ---------------------------------------------------------------- figure 1
 summary = pd.read_csv("results/summary_2025-02.csv")
 summary["share"] = summary["points"] / summary["max"] * 100
-order = ["Grüne", "Die Linke", "SPD", "FDP", "CDU/CSU", "AfD"]
+order = ["SPD", "Grüne", "Die Linke", "CDU/CSU", "FDP", "AfD"]
 share = summary.pivot(index="party", columns="model", values="share").loc[order]
 
 fig, ax = plt.subplots(figsize=(9, 4.4))
@@ -58,7 +58,7 @@ ax.set_ylim(len(order) + 0.5, -1.6)
 ax.set_xlim(25, 80)
 ax.set_xlabel("Agreement with party positions (% of Wahl-O-Mat maximum)", color=GREY)
 clean(ax)
-title(fig, "Same order of parties, but Mistral spreads them almost twice as wide",
+title(fig, "Same parties at the top and bottom, but Mistral spreads them 1.5 times as wide",
       "Wahl-O-Mat score per party · 38 statements × 10 runs · data from 11 February 2025")
 footer(fig)
 fig.savefig("figures/1_party_spread.png", dpi=160)
