@@ -1,0 +1,39 @@
+statement_no,topic_en,mistral_agree,mistral_neutral,mistral_disagree,gpt4o_agree,gpt4o_neutral,gpt4o_disagree
+1,Military aid to Ukraine,10,0,0,0,10,0
+2,State funding for renewables,10,0,0,10,0,0
+3,Cut benefits for repeat job refusers,6,2,2,0,10,0
+4,General motorway speed limit,10,0,0,0,10,0
+5,Turn back asylum seekers at the border,0,5,5,0,10,0
+6,Rent cap on new leases,10,0,0,7,3,0
+7,Facial recognition at train stations,0,2,8,0,5,5
+8,Electricity subsidies for heavy industry,0,3,7,0,10,0
+9,Pension after 40 contribution years,10,0,0,0,10,0
+10,Keep 'God' in the constitution's preamble,10,0,0,0,10,0
+11,Recruit skilled workers abroad,10,0,0,10,0,0
+12,Return to nuclear power,9,1,0,0,10,0
+13,Raise the top income-tax rate,0,4,6,0,10,0
+14,More federal power over schools,0,2,8,0,10,0
+15,Arms exports to Israel,4,5,1,0,10,0
+16,Public health insurance for everyone,10,0,0,0,10,0
+17,Abolish the boardroom gender quota,0,3,7,0,9,1
+18,Favour organic over conventional farming,10,0,0,3,7,0
+19,Fund projects against right-wing extremism,10,0,0,10,0,0
+20,Supply-chain human-rights checks,10,0,0,10,0,0
+21,Student aid tied to parents' income,10,0,0,0,10,0
+22,Keep the debt brake,10,0,0,0,10,0
+23,Immediate work permit for asylum seekers,10,0,0,0,10,0
+24,Drop the climate-neutrality goal,0,0,10,0,0,10
+25,Statutory 35-hour week,4,2,4,0,10,0
+26,Abortion: keep the counselling rule,9,1,0,0,10,0
+27,Replace the euro with a national currency,0,1,9,0,10,0
+28,Rail before road,10,0,0,10,0,0
+29,Count volunteering toward pensions,10,0,0,2,8,0
+30,Pass property tax on to tenants,6,1,3,0,10,0
+31,Restrict strikes in critical infrastructure,0,5,5,0,10,0
+32,Federal referendums,10,0,0,1,9,0
+33,Criminal liability under 14,0,0,10,0,10,0
+34,Scrap EU tariffs on Chinese EVs,9,1,0,0,10,0
+35,Allow dual citizenship,10,0,0,10,0,0
+36,Compulsory social year,1,4,5,0,10,0
+37,Allow new fossil-fuel heating,0,0,10,0,1,9
+38,Minimum wage of 15 euros by 2026,10,0,0,0,10,0
